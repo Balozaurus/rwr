@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c6l2ugh6kjx5r"]
+
+[ext_resource type="PackedScene" uid="uid://clj47dloa8eoc" path="res://zestaw_platform/Models/GLB format/flag.glb" id="1_ydidh"]
+
+[node name="FlagaCzerwStoj" type="Node3D" unique_id=134212459]
+
+[node name="flag2" parent="." unique_id=474538598 instance=ExtResource("1_ydidh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01763916, 0, -0.022827148)

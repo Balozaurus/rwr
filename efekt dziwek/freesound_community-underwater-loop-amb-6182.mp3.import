@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b7oy7xvoyy5mi"
+path="res://.godot/imported/freesound_community-underwater-loop-amb-6182.mp3-549e52f0c09f8d56f6b2fa422702b76e.mp3str"
+
+[deps]
+
+source_file="res://efekt dziwek/freesound_community-underwater-loop-amb-6182.mp3"
+dest_files=["res://.godot/imported/freesound_community-underwater-loop-amb-6182.mp3-549e52f0c09f8d56f6b2fa422702b76e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
